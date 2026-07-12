@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# OS
+.DS_Store
+# Envs
+venv/
+.venv/
+# Model artifacts / large arrays (never commit)
+checkpoints/
+*.pth
+*.pt
+*.npy
+*.npz
